@@ -389,5 +389,40 @@
    "USTEC",
    "XAUUSD"
   ]
+ },
+ {
+  "date": "2026-11-28",
+  "week_from": "2026-11-23",
+  "week_to": "2026-11-29",
+  "account": 55950604,
+  "server": "Tickmill-Live",
+  "account_type": "real",
+  "balance": 877.22,
+  "equity": 880.59,
+  "start_balance": 1000.0,
+  "trades_week": 16,
+  "wins_week": 5,
+  "losses_week": 11,
+  "money_week": -29.2,
+  "pf_week": 0.67,
+  "trades_total": 179,
+  "grow_total_pct": -10.88,
+  "dd_now_pct": 38.39,
+  "dd_max_pct": 38.54,
+  "level": "разбор",
+  "exp_pct": -0.209,
+  "exp_n": 100,
+  "exp_ready": true,
+  "symbols_week": [
+   "DE40",
+   "EURJPY",
+   "JP225",
+   "NZDUSD",
+   "USDCAD",
+   "USDCHF",
+   "USDJPY",
+   "USTEC",
+   "XAUUSD"
+  ]
  }
 ]
