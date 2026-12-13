@@ -459,5 +459,38 @@
    "USTEC",
    "XAUUSD"
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "week_from": "2026-12-07",
+  "week_to": "2026-12-13",
+  "account": 55950604,
+  "server": "Tickmill-Live",
+  "account_type": "real",
+  "balance": 819.7,
+  "equity": 823.32,
+  "start_balance": 1000.0,
+  "trades_week": 15,
+  "wins_week": 6,
+  "losses_week": 9,
+  "money_week": 18.34,
+  "pf_week": 1.24,
+  "trades_total": 210,
+  "grow_total_pct": -16.41,
+  "dd_now_pct": 43.92,
+  "dd_max_pct": 47.31,
+  "level": "стоп",
+  "exp_pct": -0.274,
+  "exp_n": 100,
+  "exp_ready": true,
+  "symbols_week": [
+   "BRENT",
+   "DE40",
+   "EURUSD",
+   "NZDUSD",
+   "USDCAD",
+   "USTEC",
+   "XAUUSD"
+  ]
  }
 ]
